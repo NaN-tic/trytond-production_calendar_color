@@ -61,3 +61,7 @@ msgstr "En execució"
 msgctxt "selection:production.calendar.color,state:"
 msgid "Waiting"
 msgstr "En espera"
+
+msgctxt "model:production.calendar.color,string:"
+msgid "Production Calendar Color"
+msgstr "Color del calendari de producció"
